@@ -1,3 +1,3 @@
 :HL["/guo-beina-portfolio/_next/static/css/a8ac0cf36763611a.css","style"]
 :HL["/guo-beina-portfolio/assets/main-images-optimized/foodmaker-01.webp","image",{"fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"work","param":null,"prefetchHints":0,"slots":{"children":{"name":"category","param":{"type":"d","key":"main-images","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"XEtFGiLqip_tKdEN50mvb"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"work","param":null,"prefetchHints":0,"slots":{"children":{"name":"category","param":{"type":"d","key":"main-images","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"4zbDanOpSoXePqXE0rEnE"}
