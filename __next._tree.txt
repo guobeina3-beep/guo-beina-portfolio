@@ -1,0 +1,2 @@
+:HL["/guo-beina-portfolio/_next/static/css/a8ac0cf36763611a.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"pXxy-sszv9w7LntHNDOsT"}

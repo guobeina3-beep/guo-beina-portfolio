@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[7133,[],""]
+3:I[4201,[],""]
+4:I[2345,["177","static/chunks/app/layout-dcedeed5c2527318.js"],"default"]
+:HL["/guo-beina-portfolio/_next/static/css/a8ac0cf36763611a.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/guo-beina-portfolio/_next/static/css/a8ac0cf36763611a.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":[["$","head",null,{"children":["$","style",null,{"dangerouslySetInnerHTML":{"__html":"@font-face{font-family:Harmony;src:url('/guo-beina-portfolio/fonts/HarmonyOS-Regular.ttf') format('truetype');font-weight:400;font-display:swap}@font-face{font-family:Harmony;src:url('/guo-beina-portfolio/fonts/HarmonyOS-Bold.ttf') format('truetype');font-weight:700;font-display:swap}"}}]}],["$","body",null,{"children":[["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}],["$","$L4",null,{}]]}]]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"pXxy-sszv9w7LntHNDOsT"}
